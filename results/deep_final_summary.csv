@@ -1,0 +1,5 @@
+agent,env,value,comparison,share_operated
+DQN,continuous,J 11.1820 +- 0.0315,vs best rule -0.0741,operated 0.0183
+Double DQN,continuous,J 11.1946 +- 0.0321,vs best rule -0.0615,operated 0.0312
+Actor-critic,continuous,J 11.1730 +- 0.0421,vs best rule -0.0831,operated 0.0437
+DQN (tabular env),tabular,gap 0.0629 +- 0.0317,agreement 0.822 +- 0.124,

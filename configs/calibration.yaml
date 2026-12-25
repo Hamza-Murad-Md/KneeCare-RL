@@ -1,0 +1,21 @@
+# Calibration of the OAI-derived parameters (Session 1). Read by code/calibrate_oai.py.
+data_root: D:/OAI
+commons: D:/OAI/ANALYSIS_COMMONS          # read-only
+ascii_dir: D:/OAI/OAICompleteData_ASCII/OAICompleteData_ASCII
+partition: train                          # the ONLY partition ever read
+# KL deduplication (P1_KNEECAST protocol 4.2.1): READPRJ 42->37 already applied in kl_long
+kl_pair_precedence: [15, 37, 43]          # R4: first project that supplies BOTH grades of a pair
+# visits that form the yearly chain for WOMAC (V02 and V04 are the 18/30-month half-year visits)
+womac_chain: [V00, V01, V03, V05, V06, V07, V08, V09, V10, V11, V12, V13, V14]
+kl_visits: [V00, V01, V03, V05, V06, V08, V10, V12]
+yearly_gap_years: [0.5, 1.5]              # a "one-year" pair must be 6-18 months apart (real dates)
+four_year_gap_years: [3.5, 4.5]           # validation pairs V00 -> V06
+postop_min_days: 182                      # first post-operative visit at least 6 months after TKR
+postop_max_years: 2.0                     # ... and at most 2 years after it
+preop_max_years: 2.0                      # last pre-operative WOMAC no more than 2 years before TKR
+kl_carry_years: 2.0                       # KL of the latest X-ray at most 2 years before a visit
+tkr_total_only: true                      # V99E?KTLPR == 1; partial replacements censor the knee
+pain_bands: [0, 1, 5, 10]                 # band b = number of cut-points <= w; band 0 iff w == 0
+age_min: 45
+age_max: 95
+small_cell: 20

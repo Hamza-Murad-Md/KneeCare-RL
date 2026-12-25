@@ -1,0 +1,5 @@
+algo,alpha,eps_min,gamma,q_init,mean_gap,mean_agreement
+q_learning,cnt0.8,0.2,0.95,0.0,0.0173,0.632
+sarsa,cnt0.8,0.2,0.95,0.0,0.0197,0.463
+expected_sarsa,cnt0.8,0.2,0.95,0.0,0.0205,0.448
+double_q,cnt0.6,0.2,0.95,0.0,0.0211,0.386

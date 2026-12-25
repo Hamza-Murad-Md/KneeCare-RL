@@ -1,0 +1,25 @@
+# --- OAI data rules: no OAI-derived subject-level file ever enters Git ---
+# Raw / subject-level extracts and temporary parsing files
+*.txt.tmp
+tmp/
+**/subject_level/**
+*_subject*.csv
+*.parquet
+*.sas7bdat
+*.xpt
+# trial files from 11 Dec 2026 contain only aggregates but read raw paths; keep them out of Git
+trial_*.py
+trial_*.json
+# course materials are the lecturer's files, not ours
+course_materials/
+# environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# large run outputs (aggregate logs are kept; checkpoints are not)
+runs/**/*.pt
+runs/**/*.npz
+results/**/*.pt
+results/**/*_G.npy
+submission/

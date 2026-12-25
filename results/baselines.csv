@@ -1,0 +1,14 @@
+policy,J_discounted_QALY,gap_to_optimum,agreement_visit_weighted,share_native_visits_operated
+optimal_VI,11.17702,0.00000,1.00000,0.04707
+never,11.00686,0.17016,0.85348,0.00000
+immediately,11.15532,0.02171,0.14652,0.08389
+threshold_KL>=2_band>=1,11.16935,0.00767,0.62572,0.07248
+threshold_KL>=2_band>=2,11.17009,0.00693,0.87371,0.04647
+threshold_KL>=2_band>=3,11.13323,0.04379,0.88431,0.01972
+threshold_KL>=3_band>=1,11.15462,0.02240,0.94392,0.03078
+threshold_KL>=3_band>=2,11.14643,0.03059,0.88529,0.02368
+threshold_KL>=3_band>=3,11.10781,0.06921,0.86149,0.01227
+threshold_KL>=4_band>=1,11.10000,0.07702,0.86933,0.01438
+threshold_KL>=4_band>=2,11.09391,0.08311,0.86065,0.01186
+threshold_KL>=4_band>=3,11.06607,0.11095,0.85532,0.00651
+observed_OAI,11.06289,0.11413,0.85457,0.00911

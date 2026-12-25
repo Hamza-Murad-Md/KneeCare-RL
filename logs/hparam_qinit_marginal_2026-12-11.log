@@ -1,0 +1,4 @@
+q_learning [0.023, 0.0665]
+sarsa [0.0232, 0.0558]
+expected_sarsa [0.0232, 0.0565]
+double_q [0.0238, 0.0443]

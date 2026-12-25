@@ -1,0 +1,28 @@
+# Session 5 defaults (D-025). Same environment-step budget for every agent.
+runs: [dqn, ddqn, actor_critic, dqn_tabular]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+eval_patients: 1000          # checkpoint evaluation (common random numbers)
+final_patients: 20000        # final evaluation and references
+workers: 10
+dqn:
+  total_steps: 300000
+  lr: 0.0005
+  batch: 64
+  buffer: 100000
+  target_period: 2000
+  train_every: 4
+  learn_start: 5000
+  width: 64
+  eps_start: 1.0
+  eps_end: 0.05
+  eps_decay_steps: 100000
+  eval_every: 30000
+actor_critic:
+  total_steps: 300000
+  n_envs: 16
+  lr_actor: 0.0003
+  lr_critic: 0.001
+  entropy: 0.01
+  width: 64
+  baseline: true
+  eval_every: 30000

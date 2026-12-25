@@ -1,0 +1,4 @@
+agent,setting,mean_J,sd_J,hyperparameters
+dqn,2,11.1739,0.0848,"{""lr"": 0.0015052868992262761, ""batch"": 128, ""target_period"": 500, ""buffer"": 100000, ""width"": 64}"
+ddqn,1,11.1586,0.0364,"{""lr"": 0.0003034116827936258, ""batch"": 64, ""target_period"": 2000, ""buffer"": 100000, ""width"": 128}"
+actor_critic,1,11.1283,0.0485,"{""lr_actor"": 0.00014700171857664858, ""lr_critic"": 0.0025036155346945055, ""baseline"": false, ""entropy"": 0.05, ""width"": 64}"

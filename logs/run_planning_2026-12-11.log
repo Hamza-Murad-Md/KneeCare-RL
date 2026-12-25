@@ -1,0 +1,28 @@
+{
+ "J_star": 11.177020973958392,
+ "vi_iterations": 51,
+ "pi_iterations": 5,
+ "vi_pi_max_abs_diff": 8.881784197001252e-15,
+ "policies_identical": true,
+ "n_native_states_operate": 360,
+ "share_visits_operated_pi_star": 0.04706887046057645
+}
+optimal_VI                       J=11.1770 gap=0.0000 agree=1.000 op_share=0.047
+never                            J=11.0069 gap=0.1702 agree=0.853 op_share=0.000
+immediately                      J=11.1553 gap=0.0217 agree=0.147 op_share=0.084
+threshold_KL>=2_band>=1          J=11.1694 gap=0.0077 agree=0.626 op_share=0.072
+threshold_KL>=2_band>=2          J=11.1701 gap=0.0069 agree=0.874 op_share=0.046
+threshold_KL>=2_band>=3          J=11.1332 gap=0.0438 agree=0.884 op_share=0.020
+threshold_KL>=3_band>=1          J=11.1546 gap=0.0224 agree=0.944 op_share=0.031
+threshold_KL>=3_band>=2          J=11.1464 gap=0.0306 agree=0.885 op_share=0.024
+threshold_KL>=3_band>=3          J=11.1078 gap=0.0692 agree=0.861 op_share=0.012
+threshold_KL>=4_band>=1          J=11.1000 gap=0.0770 agree=0.869 op_share=0.014
+threshold_KL>=4_band>=2          J=11.0939 gap=0.0831 agree=0.861 op_share=0.012
+threshold_KL>=4_band>=3          J=11.0661 gap=0.1109 agree=0.855 op_share=0.007
+observed_OAI                     J=11.0629 gap=0.1141 agree=0.855 op_share=0.009
+KL 0 lowest operating band by age 45..94: [None, None, None, None, None, None, None, None, None, None]
+KL 1 lowest operating band by age 45..94: [None, None, None, None, None, None, None, None, None, None]
+KL 2 lowest operating band by age 45..94: [3, 3, 3, 3, 3, 2, 2, 2, 2, 2]
+KL 3 lowest operating band by age 45..94: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+KL 4 lowest operating band by age 45..94: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+max gain of operating now by KL/band: [[0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0], [-0.05, -0.021, 0.003, 0.112], [-0.036, 0.012, 0.035, 0.139], [-0.028, 0.022, 0.058, 0.152]]

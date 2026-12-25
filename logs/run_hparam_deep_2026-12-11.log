@@ -1,0 +1,56 @@
+150 runs
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\DOC\anaconda3\envs\oai\Lib\concurrent\futures\process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DOC\anaconda3\envs\oai\Lib\concurrent\futures\process.py", line 210, in _process_chunk
+    return [fn(*args) for args in chunk]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DOC\anaconda3\envs\oai\Lib\concurrent\futures\process.py", line 210, in <listcomp>
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "D:\OAI\RL_COURSE_KNEECARE\code\run_hparam_deep.py", line 48, in one
+    _, greedy, _ = train_dqn(mk(), c, 20_000 + seed, mask_continuous)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\OAI\RL_COURSE_KNEECARE\code\kneecare\agents_deep.py", line 125, in train_dqn
+    a = int(rng.choice(np.flatnonzero(m)))
+                       ^^^^^^^^^^^^^^^^^
+  File "C:\Users\DOC\anaconda3\envs\oai\Lib\site-packages\numpy\core\numeric.py", line 612, in _flatnonzero_dispatcher
+    return (a,)
+           ^^^^
+SystemError: no locals when loading <NULL>
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\OAI\RL_COURSE_KNEECARE\code\run_hparam_deep.py", line 125, in <module>
+    main()
+  File "D:\OAI\RL_COURSE_KNEECARE\code\run_hparam_deep.py", line 72, in main
+    for k, r in enumerate(ex.map(one, jobs)):
+  File "C:\Users\DOC\anaconda3\envs\oai\Lib\concurrent\futures\process.py", line 620, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "C:\Users\DOC\anaconda3\envs\oai\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DOC\anaconda3\envs\oai\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DOC\anaconda3\envs\oai\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DOC\anaconda3\envs\oai\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+SystemError: no locals when loading <NULL>
+150 runs
+25/150 done
+50/150 done
+75/150 done
+100/150 done
+125/150 done
+150/150 done
+selected ['dqn', 2, '11.1739', '0.0848', '{"lr": 0.0015052868992262761, "batch": 128, "target_period": 500, "buffer": 100000, "width": 64}']
+selected ['ddqn', 1, '11.1586', '0.0364', '{"lr": 0.0003034116827936258, "batch": 64, "target_period": 2000, "buffer": 100000, "width": 128}']
+selected ['actor_critic', 1, '11.1283', '0.0485', '{"lr_actor": 0.00014700171857664858, "lr_critic": 0.0025036155346945055, "baseline": false, "entropy": 0.05, "width": 64}']

@@ -1,0 +1,5 @@
+d*-weighted mean bias of final Q tables (Q - q*), decision states, 10 seeds
+q_learning      wait -0.037  TKR -0.079  (wait - TKR) +0.043
+sarsa           wait -0.099  TKR -0.088  (wait - TKR) -0.011
+expected_sarsa  wait -0.083  TKR -0.089  (wait - TKR) +0.006
+double_q        wait -0.223  TKR -0.046  (wait - TKR) -0.177

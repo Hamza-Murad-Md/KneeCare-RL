@@ -1,0 +1,33 @@
+# Base-case parameters of MDP_SPEC.md (Session 2, 2026-12-11).
+# OAI-derived tables are read from data_agg/ (Session 1); literature values below.
+# status: SOURCED = value retrieved from the cited source and DOI-checked;
+#         DERIVED = computed from sourced inputs by a script in code/;
+#         UNSOURCED = documented fallback, flagged (see DECISIONS.md D-018).
+age_min: 45
+age_max: 95                    # terminal at 95 (horizon)
+gamma: 0.97                    # SOURCED: 3%/yr, as in Losina 2009 (verified in text, US reference-case practice); Sanders 2016 = US reference-case guideline (3% figure not verified in retrieved abstract)
+tkr_min_kl: 2                  # D-021: TKR only on radiographic OA (KL >= 2); a no-op below
+kl_monotone: true              # D-010
+phi_pool_small_rows: true      # D-011
+utility:                       # u(b), b = 0..3 ; DERIVED: Barton 2008 Model E applied to OAI train V00 (code/utility_by_band.py)
+  values: [0.7680, 0.7457, 0.6486, 0.4386]
+  source: data_agg/utility_by_band.csv (barton_mean)
+  status: DERIVED
+delta_tkr:                     # one-time QALY loss of TKR surgery and recovery
+  value: 0.05
+  status: UNSOURCED            # fallback, flagged; sensitivity 0.00-0.10
+delta_rev:                     # one-time QALY loss of revision surgery
+  value: 0.10
+  status: UNSOURCED            # fallback, flagged; sensitivity 0.00-0.20
+mu_op:                         # peri-operative mortality of TKR
+  value: 0.0063                # SOURCED: Losina 2009 Table 1, overall Medicare population (doi:10.1001/archinternmed.2009.136)
+  status: SOURCED
+revision_annual:               # h(a) by CURRENT age; DERIVED: code/calibrate_revision.py from Bayliss 2017 LTRR targets
+  lt60: 0.021934
+  a60_69: 0.012841
+  ge70: 0.003584
+  status: DERIVED
+mortality:
+  file: data_lit/us_lifetable_2021_total_qx.csv   # SOURCED: Arias, Xu, Kochanek 2023, NVSR 72(12), Table 1 (doi:10.15620/cdc:132418)
+  multiplier: 1.0
+  status: SOURCED

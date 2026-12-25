@@ -1,0 +1,15 @@
+54 settings x 4 agents x 5 seeds = 1080 runs
+100/1080 done
+200/1080 done
+300/1080 done
+400/1080 done
+500/1080 done
+600/1080 done
+700/1080 done
+800/1080 done
+900/1080 done
+1000/1080 done
+selected ('q_learning', 'cnt0.8', 0.2, 0.95, 0.0) gap 0.0173 agreement 0.632
+selected ('sarsa', 'cnt0.8', 0.2, 0.95, 0.0) gap 0.0197 agreement 0.463
+selected ('expected_sarsa', 'cnt0.8', 0.2, 0.95, 0.0) gap 0.0205 agreement 0.448
+selected ('double_q', 'cnt0.6', 0.2, 0.95, 0.0) gap 0.0211 agreement 0.386

@@ -1,0 +1,9 @@
+native next-year P(w=0) sim 0.424 (OAI .502)
+start band shares sim [0.442 0.328 0.199 0.032] OAI [.446 .35 .151 .053]
+sim yearly band transition (all KL):
+[[0.692 0.263 0.044 0.   ]
+ [0.374 0.404 0.215 0.008]
+ [0.056 0.307 0.556 0.08 ]
+ [0.004 0.089 0.593 0.314]]
+never-policy MC J 11.1 +- 0.138
+first-4-years P(w=0) from OAI-like start (comparable to OAI follow-up window): 0.445 (OAI .502)

@@ -1,0 +1,6 @@
+quantile 0.10: 0.0086 QALY
+quantile 0.25: 0.0246 QALY
+quantile 0.50: 0.0368 QALY
+quantile 0.75: 0.0819 QALY
+quantile 0.90: 0.0905 QALY
+d*-weighted share of decision states with gap >= 0.05: 0.425

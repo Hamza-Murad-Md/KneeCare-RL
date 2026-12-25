@@ -1,0 +1,4 @@
+['DQN', 'continuous', 'J 11.1618 +- 0.0425', 'vs best rule -0.0943', 'operated 0.0170']
+['Double DQN', 'continuous', 'J 11.2055 +- 0.0318', 'vs best rule -0.0506', 'operated 0.0330']
+['Actor-critic', 'continuous', 'J 11.1416 +- 0.0482', 'vs best rule -0.1145', 'operated 0.0277']
+['DQN (tabular env)', 'tabular', 'gap 0.0318 +- 0.0319', 'agreement 0.763 +- 0.162', '']

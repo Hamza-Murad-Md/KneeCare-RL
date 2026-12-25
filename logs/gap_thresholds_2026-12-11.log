@@ -1,0 +1,4 @@
+q_learning: seeds reaching gap <= 0.01: 6/10; median episodes among those: 700000
+sarsa: seeds reaching gap <= 0.01: 0/10; median episodes among those: nan
+expected_sarsa: seeds reaching gap <= 0.01: 0/10; median episodes among those: nan
+double_q: seeds reaching gap <= 0.01: 0/10; median episodes among those: nan

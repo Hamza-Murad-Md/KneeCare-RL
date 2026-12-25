@@ -1,0 +1,19 @@
+# Session 6b random search (D-027). Same budget per agent: 10 sampled settings x 5 seeds x 150k steps.
+search_seed: 2026
+n_settings: 10
+seeds: [0, 1, 2, 3, 4]            # run seeds 20000 + seed
+total_steps: 150000
+eval_patients: 2000               # common random numbers, seeds 10^6 + i
+workers: 12
+dqn_space:                        # DQN and Double DQN are run on the SAME 10 sampled settings
+  lr: [loguniform, 0.0001, 0.002]
+  batch: [choice, 32, 64, 128]
+  target_period: [choice, 500, 2000, 5000]
+  buffer: [choice, 20000, 100000]
+  width: [choice, 32, 64, 128]
+actor_critic_space:
+  lr_actor: [loguniform, 0.00003, 0.003]
+  lr_critic: [loguniform, 0.0001, 0.003]
+  baseline: [choice, true, false]
+  entropy: [choice, 0.0, 0.01, 0.05]
+  width: [choice, 32, 64, 128]

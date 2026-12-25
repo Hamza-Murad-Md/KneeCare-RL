@@ -1,0 +1,10 @@
+# One-way sensitivity ranges (Session 7 uses these). low / high, with the reason.
+gamma:           {low: 0.95, high: 1.00, why: "5% and 0% discounting around the 3% base (Losina 2009)"}
+utility_map:     {scenario: xie, values: [0.8299, 0.8032, 0.7545, 0.6947], why: "Xie 2010 OLS mapping (Japanese tariff) via Kiadaliri 2016; compressed range"}
+utility_scale_severe_gap: {low: 0.5, high: 1.5, why: "scales u(0)-u(b) gaps; mapping error is largest for severe states (Kiadaliri 2016) - convention, flagged"}
+delta_tkr:       {low: 0.00, high: 0.10, why: "UNSOURCED fallback range, flagged"}
+delta_rev:       {low: 0.00, high: 0.20, why: "UNSOURCED fallback range, flagged"}
+mu_op:           {low: 0.0020, high: 0.0114, why: "low: Hunt 2014 NJR 45-day mortality 2011 (doi:10.1016/S0140-6736(14)60540-7); high: Losina 2009 high-risk group"}
+revision_multiplier: {low: 0.5, high: 2.0, why: "convention, flagged; brackets Bayliss overall 10-yr 3.9% (0.004/yr) and Losina late failure 0.0134/yr"}
+mortality_multiplier: {low: 0.85, high: 1.15, why: "convention, flagged; 2021 table includes COVID-19 excess mortality; OAI participants may differ from US population"}
+kl_matrix:       {scenario: raw, why: "D-010 raw K with reading-noise decreases"}

@@ -1,0 +1,6 @@
+J_star_b: mean 11.1718  2.5-97.5% [11.1450, 11.2138]
+agreement_pi_star_b_vs_base: mean 0.9321  2.5-97.5% [0.7712, 0.9882]
+share_native_visits_operated: mean 0.0460  2.5-97.5% [0.0329, 0.0629]
+qlearning_gap_on_b: mean 0.0096  2.5-97.5% [0.0065, 0.0154]
+qlearning_agreement_on_b: mean 0.8559  2.5-97.5% [0.7205, 0.9072]
+qlearning_agreement_vs_base_pi_star: mean 0.8671  2.5-97.5% [0.7420, 0.9106]

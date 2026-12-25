@@ -1,0 +1,48 @@
+['never', '11.0894', '0.0619', '0.0000']
+['immediately', '11.2198', '0.0634', '0.0693']
+['threshold_KL>=2_band>=2', '11.2561', '0.0630', '0.0433']
+['tabular_pi*_discretised', '11.2200', '0.0629', '0.0432']
+dqn           seed 50000: last eval {'J': 11.164537317302827, 'share_operated': 0.013846242975493889}
+dqn           seed 50001: last eval {'J': 11.168909969325462, 'share_operated': 0.0346531057028696}
+dqn           seed 50002: last eval {'J': 11.210187540010612, 'share_operated': 0.03094127332601537}
+dqn           seed 50003: last eval {'J': 11.121059166245635, 'share_operated': 0.00013478905512872354}
+dqn           seed 50004: last eval {'J': 11.130698253364981, 'share_operated': 0.008468130419349932}
+dqn           seed 50005: last eval {'J': 11.275698618940488, 'share_operated': 0.026858255556301617}
+dqn           seed 50006: last eval {'J': 11.149292086089002, 'share_operated': 0.01641299409359382}
+dqn           seed 50007: last eval {'J': 11.218849679515156, 'share_operated': 0.017435078887592853}
+dqn           seed 50008: last eval {'J': 11.232432991065314, 'share_operated': 0.02986419068736142}
+dqn           seed 50009: last eval {'J': 11.20758870960225, 'share_operated': 0.016095909418882167}
+ddqn          seed 50000: last eval {'J': 11.199428203989541, 'share_operated': 0.02329164938066734}
+ddqn          seed 50001: last eval {'J': 11.239233496972075, 'share_operated': 0.04311555298587594}
+ddqn          seed 50002: last eval {'J': 11.211608166648665, 'share_operated': 0.03816912335143522}
+ddqn          seed 50003: last eval {'J': 11.241359163445413, 'share_operated': 0.021852168761929837}
+ddqn          seed 50004: last eval {'J': 11.200096963352438, 'share_operated': 0.07377136185118352}
+ddqn          seed 50005: last eval {'J': 11.237213197569165, 'share_operated': 0.044906166219839144}
+ddqn          seed 50006: last eval {'J': 11.122052471262785, 'share_operated': 0.0025900744646408583}
+ddqn          seed 50007: last eval {'J': 11.262603844235647, 'share_operated': 0.021815777875716175}
+ddqn          seed 50008: last eval {'J': 11.309218326747793, 'share_operated': 0.05212050792596896}
+ddqn          seed 50009: last eval {'J': 11.23527699527848, 'share_operated': 0.00883464406087223}
+actor_critic  seed 50000: last eval {'J': 11.200096963352438, 'share_operated': 0.07377136185118352}
+actor_critic  seed 50001: last eval {'J': 11.26626120966743, 'share_operated': 0.0566341594345531}
+actor_critic  seed 50002: last eval {'J': 11.122662968073485, 'share_operated': 0.00027091705422856366}
+actor_critic  seed 50003: last eval {'J': 11.260458019336523, 'share_operated': 0.04905660377358491}
+actor_critic  seed 50004: last eval {'J': 11.200096963352438, 'share_operated': 0.07377136185118352}
+actor_critic  seed 50005: last eval {'J': 11.200096963352438, 'share_operated': 0.07377136185118352}
+actor_critic  seed 50006: last eval {'J': 11.121475535335453, 'share_operated': 0.0}
+actor_critic  seed 50007: last eval {'J': 11.121475535335453, 'share_operated': 0.0}
+actor_critic  seed 50008: last eval {'J': 11.200096963352438, 'share_operated': 0.07377136185118352}
+actor_critic  seed 50009: last eval {'J': 11.235871335723633, 'share_operated': 0.06180575334662489}
+dqn_tabular   seed 50000: last eval {'J': 11.133674258984952, 'gap': 0.043346714973440115, 'agree': 0.874229374387187}
+dqn_tabular   seed 50001: last eval {'J': 11.044099062001674, 'gap': 0.13292191195671776, 'agree': 0.8549689497772728}
+dqn_tabular   seed 50002: last eval {'J': 11.097372504395128, 'gap': 0.07964846956326355, 'agree': 0.8597967844088258}
+dqn_tabular   seed 50003: last eval {'J': 11.152170009544637, 'gap': 0.024850964413754895, 'agree': 0.8900976274934921}
+dqn_tabular   seed 50004: last eval {'J': 11.13301303837948, 'gap': 0.044007935578912694, 'agree': 0.8844118197197447}
+dqn_tabular   seed 50005: last eval {'J': 11.071164746733348, 'gap': 0.1058562272250434, 'agree': 0.8483048344775798}
+dqn_tabular   seed 50006: last eval {'J': 11.059781139577325, 'gap': 0.117239834381067, 'agree': 0.8558292822286996}
+dqn_tabular   seed 50007: last eval {'J': 11.159103516903063, 'gap': 0.017917457055329322, 'agree': 0.3357847972237082}
+dqn_tabular   seed 50008: last eval {'J': 11.117421794266386, 'gap': 0.05959917969200568, 'agree': 0.8750760873466088}
+dqn_tabular   seed 50009: last eval {'J': 11.172944114323908, 'gap': 0.004076859634484009, 'agree': 0.9402248879305731}
+['DQN', 'continuous', 'J 11.1820 +- 0.0315', 'vs best rule -0.0741', 'operated 0.0183']
+['Double DQN', 'continuous', 'J 11.1946 +- 0.0321', 'vs best rule -0.0615', 'operated 0.0312']
+['Actor-critic', 'continuous', 'J 11.1730 +- 0.0421', 'vs best rule -0.0831', 'operated 0.0437']
+['DQN (tabular env)', 'tabular', 'gap 0.0629 +- 0.0317', 'agreement 0.822 +- 0.124', '']

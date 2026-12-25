@@ -1,0 +1,5 @@
+algo,episodes_to_99pct_mean,ci95,env_steps_mean,seeds_reaching
+q_learning,250,0,5442,10
+sarsa,250,0,5437,10
+expected_sarsa,250,0,5438,10
+double_q,250,0,5494,10

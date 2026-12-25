@@ -1,0 +1,14 @@
+# Session 4 defaults (D-024). Same budget and schedule for every agent.
+algorithms: [q_learning, sarsa, expected_sarsa, double_q]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+n_episodes: 1000000          # about 22 million environment steps per run
+eval_every: 20000            # exact evaluation of the greedy policy at each checkpoint
+schedule:
+  eps0: 1.0                  # epsilon_k = max(eps_min, eps0 / (1 + k / eps_tau))
+  eps_tau: 500
+  eps_min: 0.1               # exploration floor (see D-024)
+  alpha_mode: count          # alpha = 1 / N(s,a)^omega (Robbins-Monro)
+  alpha_omega: 0.6
+decisive_gap: 0.05           # states with |q*(TKR) - q*(wait)| >= this are "decisive"
+target_gap: 0.02             # sample efficiency: first episode with value gap <= this
+workers: 8

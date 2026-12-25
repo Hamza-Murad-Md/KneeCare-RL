@@ -1,0 +1,5 @@
+policy,J_MC,ci95_halfwidth,share_native_visits_operated
+never,11.0894,0.0619,0.0000
+immediately,11.2198,0.0634,0.0693
+threshold_KL>=2_band>=2,11.2561,0.0630,0.0433
+tabular_pi*_discretised,11.2200,0.0629,0.0432

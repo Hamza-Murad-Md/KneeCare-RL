@@ -1,0 +1,45 @@
+# Session 6 headline re-run of the deep agents: settings selected by the random search
+# (results/hparam_deep_selected.csv), 10 fresh seeds (50000 + seed), full Session 5 budget.
+tag: deep_final
+out_dir: results/deep_final
+runs: [dqn, ddqn, actor_critic, dqn_tabular]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+seed_offset: 50000
+eval_patients: 1000
+final_patients: 20000
+workers: 12
+dqn:            # search setting 2 (also used for the tabular sanity check)
+  total_steps: 300000
+  lr: 0.0015052868992262761
+  batch: 128
+  target_period: 500
+  buffer: 100000
+  width: 64
+  train_every: 4
+  learn_start: 5000
+  eps_start: 1.0
+  eps_end: 0.05
+  eps_decay_steps: 100000
+  eval_every: 30000
+ddqn:           # search setting 1
+  total_steps: 300000
+  lr: 0.0003034116827936258
+  batch: 64
+  target_period: 2000
+  buffer: 100000
+  width: 128
+  train_every: 4
+  learn_start: 5000
+  eps_start: 1.0
+  eps_end: 0.05
+  eps_decay_steps: 100000
+  eval_every: 30000
+actor_critic:   # search setting 1
+  total_steps: 300000
+  n_envs: 16
+  lr_actor: 0.00014700171857664858
+  lr_critic: 0.0025036155346945055
+  entropy: 0.05
+  width: 64
+  baseline: false
+  eval_every: 30000

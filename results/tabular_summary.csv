@@ -1,0 +1,5 @@
+agent,final_gap_mean,final_gap_ci95,agreement_mean,agreement_ci95,agreement_decisive_mean,agreement_decisive_ci95,cum_regret_QALY_mean,cum_regret_ci95,median_episodes_to_gap<=0.02,seeds_reaching
+Q-learning,0.0189,0.0014,0.768,0.026,0.902,0.017,24217,6054,310000,10/10
+SARSA,0.0198,0.0012,0.648,0.037,0.758,0.055,24305,3983,480000,9/10
+Expected SARSA,0.0193,0.0014,0.683,0.029,0.798,0.052,23644,3882,560000,10/10
+Double Q-learning,0.0220,0.0004,0.309,0.022,0.312,0.052,24267,1863,760000,1/10

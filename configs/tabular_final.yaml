@@ -1,0 +1,18 @@
+# Session 6 headline re-run: settings selected by the grid (results/hparam_tabular_selected.csv),
+# 10 fresh seeds (50000 + seed), full Session 4 budget.
+tag: tabular_final
+out_dir: results/tabular_final
+algorithms: [q_learning, sarsa, expected_sarsa, double_q]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+seed_offset: 50000
+n_episodes: 1000000
+eval_every: 20000
+schedule: {eps0: 1.0, eps_tau: 500, alpha_mode: count, q_init: 0.0}
+schedule_by_algo:
+  q_learning:     {alpha_omega: 0.8, eps_min: 0.2, gamma: 0.95}
+  sarsa:          {alpha_omega: 0.8, eps_min: 0.2, gamma: 0.95}
+  expected_sarsa: {alpha_omega: 0.8, eps_min: 0.2, gamma: 0.95}
+  double_q:       {alpha_omega: 0.6, eps_min: 0.2, gamma: 0.95}
+decisive_gap: 0.05
+target_gap: 0.02
+workers: 8

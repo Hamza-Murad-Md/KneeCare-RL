@@ -1,0 +1,10 @@
+# Session 6a grid (D-027). Same budget (300k episodes) for every agent and setting.
+algorithms: [q_learning, sarsa, expected_sarsa, double_q]
+seeds: [0, 1, 2, 3, 4]          # run seeds are 10000 + seed (disjoint from Session 4 and the final re-run)
+n_episodes: 300000
+workers: 12
+grid:
+  alpha: [const0.05, cnt0.6, cnt0.8]     # constant step, or 1/N(s,a)^omega
+  eps_min: [0.05, 0.1, 0.2]               # exploration floor of epsilon_k = max(eps_min, 1/(1+k/500))
+  gamma: [0.95, 0.97, 0.99]               # agent's discount (evaluation always at the true 0.97)
+  q_init: [0.0, 20.0]                     # 20 = optimistic (above every q*)

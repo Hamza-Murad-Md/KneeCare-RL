@@ -1,0 +1,100 @@
+% references.bib - every DOI checked against Crossref on 2026-12-11 (code/check_dois.py,
+% logs/doi_check_2026-12-11.tsv) and/or retrieved via PubMed. Entries without a DOI are marked
+% NODOI with the source that was checked.
+
+% ---------------- model parameters ----------------
+@article{barton2008mapping,
+  author = {Barton, Garry R. and Sach, Tracey H. and Jenkinson, Claire and Avery, Anthony J. and Doherty, Michael and Muir, Kenneth R.},
+  title = {Do estimates of cost-utility based on the {EQ-5D} differ from those based on the mapping of utility scores?},
+  journal = {Health and Quality of Life Outcomes}, year = {2008}, volume = {6}, pages = {51},
+  doi = {10.1186/1477-7525-6-51}, note = {Model E, Appendix 1: base-case utility mapping}}
+@article{xie2010mapping,
+  author = {Xie, Feng and Pullenayegum, Eleanor M. and Li, Shu-Chuen and Hopkins, Robert and Thumboo, Julian and Lo, Ngai-Nung},
+  title = {Use of a disease-specific instrument in economic evaluations: mapping {WOMAC} onto the {EQ-5D} utility index},
+  journal = {Value in Health}, year = {2010}, volume = {13}, number = {8}, pages = {873--878},
+  doi = {10.1111/j.1524-4733.2010.00770.x}}
+@article{kiadaliri2016external,
+  author = {Kiadaliri, Aliasghar A. and Englund, Martin},
+  title = {Assessing the external validity of algorithms to estimate {EQ-5D-3L} from the {WOMAC}},
+  journal = {Health and Quality of Life Outcomes}, year = {2016}, volume = {14}, number = {1}, pages = {141},
+  doi = {10.1186/s12955-016-0547-y}, note = {source of the Xie coefficients used in sensitivity}}
+@article{bayliss2017revision,
+  author = {Bayliss, Lee E. and Culliford, David and Monk, A. Paul and others},
+  title = {The effect of patient age at intervention on risk of implant revision after total replacement of the hip or knee: a population-based cohort study},
+  journal = {The Lancet}, year = {2017}, volume = {389}, number = {10077}, pages = {1424--1430},
+  doi = {10.1016/S0140-6736(17)30059-4}}
+@article{hunt2014mortality,
+  author = {Hunt, Linda P. and Ben-Shlomo, Yoav and Clark, Emma M. and others},
+  title = {45-day mortality after 467,779 knee replacements for osteoarthritis from the {National Joint Registry for England and Wales}: an observational study},
+  journal = {The Lancet}, year = {2014}, volume = {384}, number = {9952}, pages = {1429--1436},
+  doi = {10.1016/S0140-6736(14)60540-7}}
+@article{losina2009cea,
+  author = {Losina, Elena and Walensky, Rochelle P. and Kessler, Courtenay L. and others},
+  title = {Cost-effectiveness of total knee arthroplasty in the {United States}: patient risk and hospital volume},
+  journal = {Archives of Internal Medicine}, year = {2009}, volume = {169}, number = {12}, pages = {1113--1121},
+  doi = {10.1001/archinternmed.2009.136}}
+@techreport{arias2023lifetables,
+  author = {Arias, Elizabeth and Xu, Jiaquan and Kochanek, Kenneth},
+  title = {United States Life Tables, 2021},
+  institution = {National Center for Health Statistics}, type = {National Vital Statistics Reports},
+  number = {72(12)}, year = {2023}, address = {Hyattsville, MD}, doi = {10.15620/cdc:132418}}
+@article{sanders2016cea,
+  author = {Sanders, Gillian D. and Neumann, Peter J. and Basu, Anirban and others},
+  title = {Recommendations for conduct, methodological practices, and reporting of cost-effectiveness analyses: {Second Panel on Cost-Effectiveness in Health and Medicine}},
+  journal = {JAMA}, year = {2016}, volume = {316}, number = {10}, pages = {1093--1103},
+  doi = {10.1001/jama.2016.12195}}
+@article{evans2019knee,
+  author = {Evans, Jonathan T. and Walker, Robert W. and Evans, Jonathan P. and Blom, Ashley W. and Sayers, Adrian and Whitehouse, Michael R.},
+  title = {How long does a knee replacement last? A systematic review and meta-analysis of case series and national registry reports with more than 15 years of follow-up},
+  journal = {The Lancet}, year = {2019}, volume = {393}, number = {10172}, pages = {655--663},
+  doi = {10.1016/S0140-6736(18)32531-5}}
+
+% ---------------- related work ----------------
+@article{ferket2017oai,
+  author = {Ferket, Bart S. and Feldman, Zachary and Zhou, Jing and Oei, Edwin H. and Bierma-Zeinstra, Sita M. A. and Mazumdar, Madhu},
+  title = {Impact of total knee replacement practice: cost effectiveness analysis of data from the {Osteoarthritis Initiative}},
+  journal = {BMJ}, year = {2017}, volume = {356}, pages = {j1131}, doi = {10.1136/bmj.j1131}}
+@misc{nguyen2024adaptive,
+  author = {Nguyen, Khanh and Nguyen, Huy Hoang and Panfilov, Egor and Tiulpin, Aleksei},
+  title = {Toward Cost-efficient Adaptive Clinical Trials in Knee Osteoarthritis with Reinforcement Learning},
+  year = {2024}, eprint = {2408.02349}, archivePrefix = {arXiv}, doi = {10.48550/arXiv.2408.02349},
+  note = {checked via arXiv API 2026-12-11}}
+@article{gottesman2019guidelines,
+  author = {Gottesman, Omer and Johansson, Fredrik and Komorowski, Matthieu and others},
+  title = {Guidelines for reinforcement learning in healthcare},
+  journal = {Nature Medicine}, year = {2019}, volume = {25}, pages = {16--18}, doi = {10.1038/s41591-018-0310-5}}
+@article{komorowski2018clinician,
+  author = {Komorowski, Matthieu and Celi, Leo A. and Badawi, Omar and Gordon, Anthony C. and Faisal, A. Aldo},
+  title = {The {Artificial Intelligence Clinician} learns optimal treatment strategies for sepsis in intensive care},
+  journal = {Nature Medicine}, year = {2018}, volume = {24}, pages = {1716--1720}, doi = {10.1038/s41591-018-0213-5}}
+
+% ---------------- RL methods ----------------
+@book{sutton2018rl,
+  author = {Sutton, Richard S. and Barto, Andrew G.},
+  title = {Reinforcement Learning: An Introduction}, edition = {2nd}, publisher = {MIT Press},
+  address = {Cambridge, MA}, year = {2018}, note = {NODOI; course textbook, cited in lectures 1 and 3}}
+@article{watkins1992q,
+  author = {Watkins, Christopher J. C. H. and Dayan, Peter}, title = {Q-learning},
+  journal = {Machine Learning}, year = {1992}, volume = {8}, pages = {279--292}, doi = {10.1007/BF00992698}}
+@inproceedings{vanseijen2009expected,
+  author = {van Seijen, Harm and van Hasselt, Hado and Whiteson, Shimon and Wiering, Marco},
+  title = {A theoretical and empirical analysis of {Expected Sarsa}},
+  booktitle = {IEEE Symposium on Adaptive Dynamic Programming and Reinforcement Learning}, year = {2009},
+  doi = {10.1109/ADPRL.2009.4927542}}
+@inproceedings{vanhasselt2010double,
+  author = {van Hasselt, Hado}, title = {Double {Q}-learning},
+  booktitle = {Advances in Neural Information Processing Systems 23}, year = {2010},
+  note = {NODOI; NeurIPS proceedings, to be checked against proceedings.neurips.cc before submission}}
+@article{mnih2015dqn,
+  author = {Mnih, Volodymyr and Kavukcuoglu, Koray and Silver, David and others},
+  title = {Human-level control through deep reinforcement learning},
+  journal = {Nature}, year = {2015}, volume = {518}, pages = {529--533}, doi = {10.1038/nature14236}}
+@inproceedings{vanhasselt2016ddqn,
+  author = {van Hasselt, Hado and Guez, Arthur and Silver, David},
+  title = {Deep reinforcement learning with double {Q}-learning},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence}, volume = {30}, year = {2016},
+  doi = {10.1609/aaai.v30i1.10295}}
+@article{williams1992reinforce,
+  author = {Williams, Ronald J.},
+  title = {Simple statistical gradient-following algorithms for connectionist reinforcement learning},
+  journal = {Machine Learning}, year = {1992}, volume = {8}, pages = {229--256}, doi = {10.1007/BF00992696}}

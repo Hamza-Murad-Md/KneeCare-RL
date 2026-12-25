@@ -1,0 +1,52 @@
+q_learning      seed 0: final gap 0.0096  agreement 0.838
+q_learning      seed 1: final gap 0.0104  agreement 0.850
+q_learning      seed 2: final gap 0.0109  agreement 0.866
+q_learning      seed 3: final gap 0.0108  agreement 0.806
+q_learning      seed 4: final gap 0.0089  agreement 0.883
+q_learning      seed 5: final gap 0.0095  agreement 0.867
+q_learning      seed 6: final gap 0.0090  agreement 0.866
+q_learning      seed 7: final gap 0.0115  agreement 0.830
+q_learning      seed 8: final gap 0.0093  agreement 0.885
+q_learning      seed 9: final gap 0.0103  agreement 0.834
+sarsa           seed 0: final gap 0.0128  agreement 0.677
+sarsa           seed 1: final gap 0.0146  agreement 0.649
+sarsa           seed 2: final gap 0.0146  agreement 0.696
+sarsa           seed 3: final gap 0.0107  agreement 0.729
+sarsa           seed 4: final gap 0.0163  agreement 0.678
+sarsa           seed 5: final gap 0.0111  agreement 0.694
+sarsa           seed 6: final gap 0.0116  agreement 0.724
+sarsa           seed 7: final gap 0.0146  agreement 0.680
+sarsa           seed 8: final gap 0.0131  agreement 0.647
+sarsa           seed 9: final gap 0.0127  agreement 0.711
+expected_sarsa  seed 0: final gap 0.0139  agreement 0.695
+expected_sarsa  seed 1: final gap 0.0135  agreement 0.697
+expected_sarsa  seed 2: final gap 0.0136  agreement 0.677
+expected_sarsa  seed 3: final gap 0.0118  agreement 0.726
+expected_sarsa  seed 4: final gap 0.0123  agreement 0.691
+expected_sarsa  seed 5: final gap 0.0116  agreement 0.705
+expected_sarsa  seed 6: final gap 0.0145  agreement 0.683
+expected_sarsa  seed 7: final gap 0.0145  agreement 0.637
+expected_sarsa  seed 8: final gap 0.0146  agreement 0.693
+expected_sarsa  seed 9: final gap 0.0125  agreement 0.700
+double_q        seed 0: final gap 0.0193  agreement 0.449
+double_q        seed 1: final gap 0.0201  agreement 0.463
+double_q        seed 2: final gap 0.0207  agreement 0.385
+double_q        seed 3: final gap 0.0193  agreement 0.503
+double_q        seed 4: final gap 0.0191  agreement 0.493
+double_q        seed 5: final gap 0.0191  agreement 0.472
+double_q        seed 6: final gap 0.0195  agreement 0.455
+double_q        seed 7: final gap 0.0185  agreement 0.444
+double_q        seed 8: final gap 0.0192  agreement 0.416
+double_q        seed 9: final gap 0.0188  agreement 0.436
+['Q-learning', '0.0100', '0.0006', '0.853', '0.018', '0.966', '0.014', '18477', '3360', '180000', '10/10']
+['SARSA', '0.0132', '0.0013', '0.688', '0.020', '0.882', '0.034', '18477', '3196', '290000', '10/10']
+['Expected SARSA', '0.0133', '0.0008', '0.691', '0.017', '0.895', '0.022', '18863', '3733', '240000', '10/10']
+['Double Q-learning', '0.0194', '0.0005', '0.452', '0.025', '0.566', '0.036', '23021', '2651', '470000', '10/10']
+['Q-learning', '0.0100', '0.0006', '0.853', '0.018', '0.966', '0.014', '18477', '3360', '180000', '10/10']
+['SARSA', '0.0132', '0.0013', '0.688', '0.020', '0.882', '0.034', '18477', '3196', '290000', '10/10']
+['Expected SARSA', '0.0133', '0.0008', '0.691', '0.017', '0.895', '0.022', '18863', '3733', '240000', '10/10']
+['Double Q-learning', '0.0194', '0.0005', '0.452', '0.025', '0.566', '0.036', '23021', '2651', '470000', '10/10']
+['Q-learning', '0.0100', '0.0006', '0.853', '0.018', '0.966', '0.014', '18477', '3360', '180000', '10/10']
+['SARSA', '0.0132', '0.0013', '0.688', '0.020', '0.882', '0.034', '18477', '3196', '290000', '10/10']
+['Expected SARSA', '0.0133', '0.0008', '0.691', '0.017', '0.895', '0.022', '18863', '3733', '240000', '10/10']
+['Double Q-learning', '0.0194', '0.0005', '0.452', '0.025', '0.566', '0.036', '23021', '2651', '470000', '10/10']
